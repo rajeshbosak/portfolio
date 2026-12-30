@@ -55,6 +55,12 @@ Page titles, descriptions and the structured data live in [`src/seo.js`](src/seo
   `localStorage` only inside effects and event handlers.
 - The link preview image is `public/og-image.jpg` (1200 × 630).
 
+### Vercel
+
+The site also builds on [Vercel](https://portfolio-olive-theta-28.vercel.app/), where it is served from the root
+instead of `/portfolio/`. [`vercel.json`](vercel.json) sets this up. Search engines are pointed to the GitHub Pages
+address on both copies. To change that, edit `SITE_URL` in `src/seo.js`.
+
 ## 🐳 Run with Docker
 
 ```bash
