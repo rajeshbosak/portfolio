@@ -17,7 +17,7 @@ export default function Hero() {
         </motion.h1>
 
         <p className="mt-6 text-gray-700 dark:text-slate-300 max-w-xl">
-          Full Stack Software Engineer with 6+ years of experience. Proficient
+          Full Stack Software Engineer with 7+ years of experience. Proficient
           in React, Angular, Node.js, MongoDB, MySQL, and DSA. I focus on
           building reliable systems, delightful UI, and practical automation
           using LLMs.
@@ -50,7 +50,7 @@ export default function Hero() {
               Current
             </div>
             <div className="font-semibold text-gray-900 dark:text-white">
-              Generative AI — COBOL → Java automation
+              Generative AI — AI Reference Architecture
             </div>
             <div className="text-xs text-gray-500 dark:text-slate-400">
               Infosys
@@ -73,7 +73,7 @@ export default function Hero() {
                 Software Engineer
               </div>
               <div className="text-lg font-semibold text-gray-900 dark:text-white">
-                6+ years experience
+                7+ years experience
               </div>
             </div>
           </div>
