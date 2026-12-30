@@ -144,6 +144,10 @@ main { animation: arrive 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
 .certs h3 { font-size: 1.2rem; line-height: 1.2; font-stretch: 100%; letter-spacing: -0.01em; font-weight: 700; }
 .certs p { color: var(--soft); }
 
+.school { display: grid; gap: 8px; }
+.school h3 { font-size: clamp(1.3rem, 2.4vw, 2rem); line-height: 1.15; }
+.school p { color: var(--soft); }
+
 /* Contact */
 .footer { background: #c2331c; color: #fff; padding-block: clamp(56px, 10vh, 110px) 32px; }
 .footer .wrap { display: grid; gap: 26px; }

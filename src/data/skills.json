@@ -40,6 +40,14 @@
         "icon": "icons/angularjs-original.svg"
       },
       {
+        "name": "Vue.js",
+        "icon": "icons/vuejs-original.svg"
+      },
+      {
+        "name": "Nuxt.js",
+        "icon": "icons/nuxtjs-original.svg"
+      },
+      {
         "name": "Redux",
         "icon": "icons/redux-original.svg"
       },
@@ -81,10 +89,21 @@
         "icon": "icons/express-original.svg"
       },
       {
+        "name": "FastAPI",
+        "icon": "icons/fastapi-original.svg"
+      },
+      {
         "name": "Microservices",
         "icon": "icons/webpack-original.svg"
       },
-      { "name": "Strapi", "icon": "icons/strapi.svg" },
+      {
+        "name": "Strapi",
+        "icon": "icons/strapi.svg"
+      },
+      {
+        "name": "WordPress",
+        "icon": "icons/wordpress-original.svg"
+      },
       {
         "name": "REST APIs",
         "icon": "icons/postman-original.svg"
@@ -92,6 +111,10 @@
       {
         "name": "Spring Boot",
         "icon": "icons/spring-original.svg"
+      },
+      {
+        "name": "Keycloak",
+        "icon": "icons/keycloak.svg"
       }
     ]
   },
@@ -109,6 +132,10 @@
       {
         "name": "GraphQL",
         "icon": "icons/graphql-plain.svg"
+      },
+      {
+        "name": "PostgreSQL",
+        "icon": "icons/postgresql-original.svg"
       }
     ]
   },
@@ -183,6 +210,22 @@
       {
         "name": "LangGraph",
         "icon": "icons/langgraph.svg"
+      },
+      {
+        "name": "LangChain",
+        "icon": "icons/langchain.svg"
+      },
+      {
+        "name": "Agentic AI",
+        "icon": "icons/agentic-ai.svg"
+      },
+      {
+        "name": "RAG Pipelines",
+        "icon": "icons/rag.svg"
+      },
+      {
+        "name": "MCP",
+        "icon": "icons/modelcontextprotocol.svg"
       }
     ]
   }
