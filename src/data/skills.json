@@ -4,23 +4,23 @@
     "items": [
       {
         "name": "C++",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+        "icon": "icons/cplusplus-original.svg"
       },
       {
         "name": "JavaScript",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+        "icon": "icons/javascript-original.svg"
       },
       {
         "name": "TypeScript",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+        "icon": "icons/typescript-original.svg"
       },
       {
         "name": "Java",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+        "icon": "icons/java-original.svg"
       },
       {
         "name": "Python",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        "icon": "icons/python-original.svg"
       }
     ]
   },
@@ -29,43 +29,43 @@
     "items": [
       {
         "name": "React.js",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+        "icon": "icons/react-original.svg"
       },
       {
         "name": "Next.js",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+        "icon": "icons/nextjs-original.svg"
       },
       {
         "name": "Angular",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg"
+        "icon": "icons/angularjs-original.svg"
       },
       {
         "name": "Redux",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg"
+        "icon": "icons/redux-original.svg"
       },
       {
         "name": "Zustand",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+        "icon": "icons/react-original.svg"
       },
       {
         "name": "Storybook",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg"
+        "icon": "icons/storybook-original.svg"
       },
       {
         "name": "MUI",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg"
+        "icon": "icons/materialui-original.svg"
       },
       {
         "name": "Module Federation",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg"
+        "icon": "icons/webpack-original.svg"
       },
       {
         "name": "Microfrontends",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/htmx/htmx-original.svg"
+        "icon": "icons/htmx-original.svg"
       },
       {
         "name": "Android Dev",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg"
+        "icon": "icons/android-original.svg"
       }
     ]
   },
@@ -74,24 +74,24 @@
     "items": [
       {
         "name": "Node.js",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+        "icon": "icons/nodejs-original.svg"
       },
       {
         "name": "Express.js",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
+        "icon": "icons/express-original.svg"
       },
       {
         "name": "Microservices",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg"
+        "icon": "icons/webpack-original.svg"
       },
-      { "name": "Strapi", "icon": "https://simpleicons.org/icons/strapi.svg" },
+      { "name": "Strapi", "icon": "icons/strapi.svg" },
       {
         "name": "REST APIs",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
+        "icon": "icons/postman-original.svg"
       },
       {
         "name": "Spring Boot",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+        "icon": "icons/spring-original.svg"
       }
     ]
   },
@@ -100,15 +100,15 @@
     "items": [
       {
         "name": "MongoDB",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+        "icon": "icons/mongodb-original.svg"
       },
       {
         "name": "MySQL",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+        "icon": "icons/mysql-original.svg"
       },
       {
         "name": "GraphQL",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg"
+        "icon": "icons/graphql-plain.svg"
       }
     ]
   },
@@ -117,47 +117,47 @@
     "items": [
       {
         "name": "Docker",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg"
+        "icon": "icons/docker-plain.svg"
       },
       {
         "name": "Jenkins",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg"
+        "icon": "icons/jenkins-original.svg"
       },
       {
         "name": "Git",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+        "icon": "icons/git-original.svg"
       },
       {
         "name": "GitHub",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+        "icon": "icons/github-original.svg"
       },
       {
         "name": "Bitbucket",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitbucket/bitbucket-original.svg"
+        "icon": "icons/bitbucket-original.svg"
       },
       {
         "name": "CI/CD",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg"
+        "icon": "icons/gitlab-original.svg"
       },
       {
         "name": "NPM",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg"
+        "icon": "icons/npm-original-wordmark.svg"
       },
       {
         "name": "Yarn",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original.svg"
+        "icon": "icons/yarn-original.svg"
       },
       {
         "name": "VSCode",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
+        "icon": "icons/vscode-original.svg"
       },
       {
         "name": "Linux",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
+        "icon": "icons/linux-original.svg"
       },
       {
         "name": "Webpack",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg"
+        "icon": "icons/webpack-original.svg"
       }
     ]
   },
@@ -166,23 +166,23 @@
     "items": [
       {
         "name": "AWS",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+        "icon": "icons/amazonwebservices-original-wordmark.svg"
       },
       {
         "name": "Azure AI",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"
+        "icon": "icons/azure-original.svg"
       },
       {
         "name": "LLMs",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        "icon": "icons/python-original.svg"
       },
       {
         "name": "GenAI",
-        "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        "icon": "icons/python-original.svg"
       },
       {
         "name": "LangGraph",
-        "icon": "https://simpleicons.org/icons/langgraph.svg"
+        "icon": "icons/langgraph.svg"
       }
     ]
   }
