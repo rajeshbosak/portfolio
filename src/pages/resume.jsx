@@ -14,7 +14,7 @@ export default function ResumeSection() {
             {profile.fullName}
           </div>
           <div className="text-sm text-muted-foreground">
-            Full Stack Software Engineer — 6+ years
+            Full Stack Software Engineer — 7+ years
           </div>
 
           <div className="mt-4 flex flex-wrap gap-2 sm:gap-3">
