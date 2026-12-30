@@ -102,7 +102,7 @@
       },
       {
         "name": "WordPress",
-        "icon": "icons/wordpress-original.svg"
+        "icon": "icons/wordpress-plain.svg"
       },
       {
         "name": "REST APIs",
