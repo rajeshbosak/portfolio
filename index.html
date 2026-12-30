@@ -1,19 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rajesh Raman Bosak — Software Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
+    <!-- scripts/prerender.js fills in each page's title and tags from src/seo.js -->
+    <!--page-head-->
+    <script>
+      // Apply the saved theme before the first paint. Must match App.jsx.
+      try {
+        if (localStorage.getItem("theme") === "light")
+          document.documentElement.classList.remove("dark");
+      } catch {}
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--page-body--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

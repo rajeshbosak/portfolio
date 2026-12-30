@@ -1,15 +1,31 @@
-import React from "react";
-import { FaHeart } from "react-icons/fa";
+import { FiArrowUpRight } from "react-icons/fi";
+import profile from "../data/profile.json";
+
+const { email, linkedin, github, leetcode } = profile.links;
 
 export default function Footer() {
   return (
-    <footer
-      className="fixed bottom-0 w-full text-center py-2 text-sm opacity-80 pointer-events-auto 
-      bg-background/10 backdrop-blur-md border-t border-border z-10"
-    >
-      <p className="flex items-center justify-center gap-1 text-muted-foreground">
-        © {new Date().getFullYear()} — Developed with <FaHeart />
-      </p>
+    <footer className="footer">
+      <div className="wrap">
+        <h2>Get in touch</h2>
+        <a className="footer-mail" href={`mailto:${email}`}>
+          {email}
+        </a>
+        <div className="footer-row">
+          <ul>
+            {[["LinkedIn", linkedin], ["GitHub", github], ["LeetCode", leetcode]].map(([name, url]) => (
+              <li key={name}>
+                <a href={url} target="_blank" rel="noreferrer">
+                  {name} <FiArrowUpRight aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p suppressHydrationWarning>
+            © {new Date().getFullYear()} {profile.fullName}
+          </p>
+        </div>
+      </div>
     </footer>
   );
 }

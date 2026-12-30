@@ -1,7 +1,7 @@
 # Rajesh Raman – Portfolio 🚀
 
-My personal portfolio website built with **React**, **Vite**, **TailwindCSS**, and modern UI/UX enhancements.  
-It showcases my career path, skills, projects, resume, and more — with beautiful animations, glassmorphism effects, and responsive design.
+My personal portfolio website built with **React**, **Vite**, **TailwindCSS**, and a hand-written WebGL particle stage.  
+It showcases my career path, skills, projects, resume, and more — with scroll-driven motion, a different colour for every project, and responsive design.
 
 ## 🌐 Live Demo
 
@@ -10,7 +10,7 @@ It showcases my career path, skills, projects, resume, and more — with beautif
 ## 📌 Features
 
 - 🌓 **Dark/Light mode** toggle
-- 🎨 **Glassmorphism & background particle effects**
+- 🎨 **A WebGL particle portrait** that reshapes into each project, role and skill as you scroll (`src/stage`)
 - 📱 **Fully responsive design**
 - 📄 Dedicated pages for:
   - Career Path
@@ -26,7 +26,7 @@ It showcases my career path, skills, projects, resume, and more — with beautif
 - **Build Tool:** Vite
 - **Deployment:** GitHub Pages
 - **Icons:** Lucide Icons
-- **Animations:** Custom CSS & JS effects
+- **Animations:** WebGL and CSS, both respecting reduced-motion settings
 
 ## 🚀 Deployment
 
@@ -44,6 +44,16 @@ npm run deploy-gh
 ```
 
 This builds the site and pushes it to `gh-pages`, so there is no separate build step.
+
+## 🔎 Search and link previews
+
+`npm run build` writes a separate HTML file for every page, plus `404.html` and `sitemap.xml`.
+Page titles, descriptions and the structured data live in [`src/seo.js`](src/seo.js).
+
+- **Adding a page:** add the route to `src/App.jsx` and an entry to `src/seo.js`.
+- Components also render in Node during the build, so use `window`, `document` and
+  `localStorage` only inside effects and event handlers.
+- The link preview image is `public/og-image.jpg` (1200 × 630).
 
 ## 🐳 Run with Docker
 
