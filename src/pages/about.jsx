@@ -53,7 +53,7 @@ export default function About() {
           className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors duration-200"
         >
           <img
-            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/leetcode/leetcode-original.svg"
+            src={`${import.meta.env.BASE_URL}icons/leetcode-original.svg`}
             alt="LeetCode"
             className="w-6 h-6"
           />
