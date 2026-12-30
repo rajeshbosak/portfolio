@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "@fontsource-variable/archivo/wdth.css";
+@import "./site.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -114,103 +116,4 @@
   * {
     @apply border-border outline-ring/50;
   }
-  body {
-    @apply bg-background text-foreground;
-  }
-}
-
-/* root color scheme */
-:root {
-  color-scheme: light dark;
-}
-
-html,
-body,
-#root {
-  transition: background-color 0.6s ease, color 0.6s ease;
-}
-
-/* smooth color transitions */
-html {
-  @apply transition-colors duration-300;
-}
-
-/* light/dark backgrounds and text */
-body {
-  @apply bg-white text-gray-900 dark:bg-[#05060a] dark:text-slate-200;
-  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial;
-  min-height: 100%;
-}
-
-/* subtle glass card */
-/* .card-glass {
-  @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 shadow-lg;
-} */
-
-/* subtle glass card - improved for light mode */
-.card-glass {
-  @apply backdrop-blur-md border rounded-2xl p-6 shadow-lg transition-colors duration-300;
-  background-color: rgba(255, 255, 255, 0.4); /* Light mode base */
-  border-color: rgba(255, 255, 255, 0.2);
-}
-
-.dark .card-glass {
-  background-color: rgba(255, 255, 255, 0.05); /* Dark mode base */
-  border-color: rgba(255, 255, 255, 0.1);
-}
-
-/* animated gradient text */
-.underline-anim {
-  background: linear-gradient(
-    90deg,
-    rgba(99, 102, 241, 1),
-    rgba(236, 72, 153, 1)
-  );
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* tilt hover */
-/* .tilt-hover {
-  transition: transform 0.28s cubic-bezier(0.22, 0.9, 0.28, 1);
-}
-.tilt-hover:hover {
-  transform: translateY(-6px) scale(1.01);
-} */
-
-/* Tilt + Glow Hover */
-/* .tilt-hover {
-  transition: transform 0.28s cubic-bezier(0.22, 0.9, 0.28, 1),
-    box-shadow 0.28s ease-in-out;
-}
-
-.tilt-hover:hover {
-  transform: translateY(-6px) scale(1.01);
-  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.2); 
-} */
-
-/* Tilt + Glow Hover - Theme Adaptive */
-.tilt-hover {
-  transition: transform 0.28s cubic-bezier(0.22, 0.9, 0.28, 1),
-    box-shadow 0.28s ease-in-out;
-}
-
-@media (prefers-color-scheme: dark) {
-  .tilt-hover:hover {
-    transform: translateY(-6px) scale(1.01);
-    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4); /* Indigo glow - more visible in dark */
-  }
-}
-
-@media (prefers-color-scheme: light) {
-  .tilt-hover:hover {
-    transform: translateY(-6px) scale(1.01);
-    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4); /* Blue glow - visible in light */
-  }
-}
-
-/* progress bar base (override colors via utility classes) */
-.progress-track {
-  @apply h-3 bg-white/6 rounded-full overflow-hidden;
 }

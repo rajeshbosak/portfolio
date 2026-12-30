@@ -1,6 +1,8 @@
 [
   {
     "name": "AI Reference Architecture",
+    "figure": "approval",
+    "field": "cobalt",
     "desc": "Role-based Generative AI platform for managing AI use cases with structured approval workflows. Leading full-stack development, with controlled Draft → Review → Approved/Rejected states and Keycloak authentication and access control.",
     "tags": [
       "Python",
@@ -15,24 +17,32 @@
   },
   {
     "name": "Pathfinder",
+    "figure": "compass",
+    "field": "sky",
     "desc": "Content platform built with Nuxt.js and WordPress. Developed responsive UI components and improved performance through server-side rendering, dynamic routing, and caching.",
     "tags": ["Nuxt.js", "Vue.js", "WordPress", "SSR"],
     "link": ""
   },
   {
     "name": "COBOL→Java Automation",
+    "figure": "translate",
+    "field": "vermilion",
     "desc": "LLM-powered automation tool converting COBOL to Java. Designed agent-based workflows for file handling, tokenization, chunking, business-rule generation, and code stitching.",
     "tags": ["LangGraph", "LLMs", "Azure AI", "Python", "Angular"],
     "link": ""
   },
   {
     "name": "MCPServerDemo",
+    "figure": "weather",
+    "field": "sun",
     "desc": "Demo MCP server using Claude + TypeScript to fetch weather data from api.weather.gov, showcasing @modelcontextprotocol/sdk for AI-driven integrations.",
     "tags": ["TypeScript", "Claude AI", "MCP", "Node.js"],
     "link": "https://github.com/rajeshbosak/MCPServerDemo"
   },
   {
     "name": "Ultra-Storefront",
+    "figure": "storefront",
+    "field": "rose",
     "desc": "White-labelled, customizable commerce platform built with microfrontends, multilingual support, locale-based forms, and integrated payments (Braintree, Cybersource, Google Pay). Led a team of 4–5 engineers delivering reusable components.",
     "tags": [
       "Next.js",
@@ -47,6 +57,8 @@
   },
   {
     "name": "Equinox Studio",
+    "figure": "blocks",
+    "field": "petrol",
     "desc": "Low-code/no-code platform for personalized commerce experiences. Built the core schema-based rendering engine and hyper-localization features, and led 5–6 member teams to deliver 10+ client demos, accelerating feature adoption by 30%.",
     "tags": [
       "Angular",

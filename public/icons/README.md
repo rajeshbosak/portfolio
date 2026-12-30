@@ -2,7 +2,9 @@
 
 Copied into the repo so the site does not depend on a CDN's latest version.
 
-- `strapi.svg`, `langgraph.svg`: simple-icons 16.42.0 (CC0-1.0)
+- `strapi.svg`, `langgraph.svg`, `keycloak.svg`, `langchain.svg`,
+  `modelcontextprotocol.svg`: simple-icons 16.42.0 (CC0-1.0)
+- `agentic-ai.svg` (bot), `rag.svg` (file-search): lucide 0.515.0 (ISC, https://lucide.dev/license)
 - Everything else: devicon 2.17.0 (MIT, licence below). Version 2.18.0 removed
   `amazonwebservices-original-wordmark.svg`.
 
