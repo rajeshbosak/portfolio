@@ -45,6 +45,16 @@ npm run deploy-gh
 
 This builds the site and pushes it to `gh-pages`, so there is no separate build step.
 
+## 🔎 Search and link previews
+
+`npm run build` writes a separate HTML file for every page, plus `404.html` and `sitemap.xml`.
+Page titles, descriptions and the structured data live in [`src/seo.js`](src/seo.js).
+
+- **Adding a page:** add the route to `src/App.jsx` and an entry to `src/seo.js`.
+- Components also render in Node during the build, so use `window`, `document` and
+  `localStorage` only inside effects and event handlers.
+- The link preview image is `public/og-image.jpg` (1200 × 630).
+
 ## 🐳 Run with Docker
 
 ```bash
