@@ -4,16 +4,14 @@ import { Hero, Skills, CareerPath, Projects, About, ResumeSection, NotFound } fr
 import { Navbar, Footer, Stage } from "./components";
 
 export default function App() {
-  const [theme, setTheme] = useState("dark");
+  const [theme, setTheme] = useState(
+    // There is no localStorage when the pages are prerendered at build time.
+    () => globalThis.localStorage?.getItem("theme") || "dark"
+  );
   const { pathname } = useLocation();
 
   useEffect(() => {
-    if (localStorage.getItem("theme") === "light") setTheme("light");
-  }, []);
-
-  useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
-    document.documentElement.classList.toggle("light", theme === "light");
   }, [theme]);
 
   useEffect(() => {
