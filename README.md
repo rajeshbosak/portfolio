@@ -30,9 +30,26 @@ It showcases my career path, skills, projects, resume, and more — with beautif
 
 ## 🚀 Deployment
 
-This portfolio is deployed on **GitHub Pages** using:
+The live site is served by **GitHub Pages** from the `gh-pages` branch.
+
+**Automatic:** every push to `master` builds the site and publishes it, using
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). To release, merge `develop` into `master`.
+You can also start a deploy by hand from the **Actions** tab with **Run workflow**.
+
+**Manual, from your machine:**
 
 ```bash
-npm run build
-npm run deploy
+npm ci
+npm run deploy-gh
 ```
+
+This builds the site and pushes it to `gh-pages`, so there is no separate build step.
+
+## 🐳 Run with Docker
+
+```bash
+docker build -f dockerfile -t portfolio .
+docker run --rm -p 8080:80 portfolio
+```
+
+Then open <http://localhost:8080/portfolio/>.
