@@ -12,6 +12,11 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  ssr: {
+    // Bundle packages into the prerender build. Node cannot import some of the
+    // CommonJS ones (react-tsparticles) the way the browser build does.
+    noExternal: true,
+  },
   build: {
     rollupOptions: {
       output: {

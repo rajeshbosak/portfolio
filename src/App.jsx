@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import {
   Hero,
   Skills,
@@ -14,7 +14,10 @@ import MovingDotsBackground from "./components/MovingDotsBackground";
 import { Navbar, Footer } from "./components";
 
 export default function App() {
-  const [theme, setTheme] = useState(localStorage.getItem("theme") || "dark");
+  const [theme, setTheme] = useState(
+    // There is no localStorage when the pages are prerendered at build time.
+    () => globalThis.localStorage?.getItem("theme") || "dark"
+  );
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", theme === "dark");
