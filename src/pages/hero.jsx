@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { FiDownload, FiEye } from "react-icons/fi";
 
@@ -34,14 +35,14 @@ export default function Hero() {
             <FiDownload /> Download Resume
           </a>
 
-          <a
-            href="#projects"
+          <Link
+            to="/projects"
             className="inline-flex items-center gap-2 px-3 py-2 sm:px-4 sm:py-3 rounded-full 
                        bg-gray-200 dark:bg-white/6 font-semibold text-sm sm:text-base
                        text-gray-800 dark:text-white"
           >
             <FiEye /> View Projects
-          </a>
+          </Link>
         </div>
 
         <div className="mt-8 flex gap-3 items-center">
