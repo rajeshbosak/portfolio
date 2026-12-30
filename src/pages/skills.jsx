@@ -60,7 +60,7 @@ export default function Skills() {
                       // className="card-glass flex flex-col items-center justify-center hover:scale-105 transition-transform duration-300"
                     >
                       <img
-                        src={skill.icon}
+                        src={`${import.meta.env.BASE_URL}${skill.icon}`}
                         alt={skill.name}
                         className={`w-16 h-16 object-contain mb-4 transition-transform duration-300 hover:rotate-6 ${
                           [

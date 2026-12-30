@@ -1,10 +1,10 @@
 # Use official Node.js image for build
-FROM node:20-alpine AS builder
+FROM node:24-alpine AS builder
 
 WORKDIR /app
 
-COPY package.json package-lock.json* pnpm-lock.yaml* yarn.lock* ./
-RUN npm install
+COPY package.json package-lock.json ./
+RUN npm ci
 
 COPY . .
 
@@ -13,11 +13,12 @@ RUN npm run build
 # Use nginx to serve the built static files
 FROM nginx:alpine
 
-# Copy built files from builder
-COPY --from=builder /app/dist /usr/share/nginx/html
+# The site is built for /portfolio/ (see "base" in vite.config.js),
+# so the files have to be served from that path.
+COPY --from=builder /app/dist /usr/share/nginx/html/portfolio
 
-# Copy custom nginx config (optional, for SPA routing)
-# COPY nginx.conf /etc/nginx/conf.d/default.conf
+# Redirects / to /portfolio/
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 EXPOSE 80
 
